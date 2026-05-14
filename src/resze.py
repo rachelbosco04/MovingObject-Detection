@@ -2,7 +2,7 @@ import cv2
 import imutils
 import os
 
-img = cv2.imread("Resize/street.png")
+img = cv2.imread("src/street.png")
 
 resizedImg = imutils.resize(img, width=150)
 

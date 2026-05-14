@@ -1,5 +1,5 @@
 import cv2
-img = cv2.imread('Smoothen/street.png')
+img = cv2.imread('src/street.png')
 
 #dst = cv2.GaussianBlur(src, (kernel),borderType)
 

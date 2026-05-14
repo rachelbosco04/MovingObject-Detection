@@ -1,7 +1,7 @@
 #dst = cv2.threshold(src, threshold, maxValueForThreshold,binary,type)[1] 
 import cv2
 
-img=cv2.imread("threshold/street.png")
+img=cv2.imread("src/street.png")
 
 grayImg = cv2.cvtColor(img,cv2.COLOR_BGR2GRAY)
 
